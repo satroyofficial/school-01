@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলাদেশ উচ্চ বিদ্যালয় - প্রধান পাতা</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bd-green': '#006a4e',
+                        'bd-red': '#f42a41',
+                        'bd-yellow': '#ffcc00'
+                    },
+                    fontFamily: {
+                        'bengali': ['Noto Sans Bengali', 'SolaimanLipi', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans Bengali', sans-serif;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .slide-in {
+            transform: translateX(-100%);
+            transition: transform 0.5s ease-out;
+        }
+        .slide-in.visible {
+            transform: translateX(0);
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-bengali">
+    <!-- Navigation -->
+    <nav class="bg-bd-green shadow-lg fixed w-full top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-4">
+                    <div class="w-10 h-10 bg-bd-red rounded-full flex items-center justify-center">
+                        <i class="fas fa-graduation-cap text-white text-lg"></i>
+                    </div>
+                    <div class="text-white font-bold text-xl">বাংলাদেশ উচ্চ বিদ্যালয়</div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#home" class="text-white hover:text-bd-yellow transition-colors">প্রধান পাতা</a>
+                    <a href="#about" class="text-white hover:text-bd-yellow transition-colors">আমাদের সম্পর্কে</a>
+                    <a href="#academics" class="text-white hover:text-bd-yellow transition-colors">শিক্ষা কার্যক্রম</a>
+                    <a href="#teachers" class="text-white hover:text-bd-yellow transition-colors">শিক্ষক-শিক্ষিকা</a>
+                    <a href="#contact" class="text-white hover:text-bd-yellow transition-colors">যোগাযোগ</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden bg-bd-green border-t border-bd-yellow">
+                <div class="px-2 pt-2 pb-3 space-y-1">
+                    <a href="#home" class="block px-3 py-2 text-white hover:bg-bd-red rounded-md">প্রধান পাতা</a>
+                    <a href="#about" class="block px-3 py-2 text-white hover:bg-bd-red rounded-md">আমাদের সম্পর্কে</a>
+                    <a href="#academics" class="block px-3 py-2 text-white hover:bg-bd-red rounded-md">শিক্ষা কার্যক্রম</a>
+                    <a href="#teachers" class="block px-3 py-2 text-white hover:bg-bd-red rounded-md">শিক্ষক-শিক্ষিকা</a>
+                    <a href="#contact" class="block px-3 py-2 text-white hover:bg-bd-red rounded-md">যোগাযোগ</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-bd-green to-bd-red text-white pt-20 pb-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-4 fade-in">
+                        বাংলাদেশ উচ্চ বিদ্যালয়
+                    </h1>
+                    <p class="text-xl mb-6 fade-in">
+                        শিক্ষা, সংস্কৃতি ও নৈতিক মূল্যবোধের আলোকে গড়ে তোলা একটি আদর্শ শিক্ষা প্রতিষ্ঠান
+                    </p>
+                    <div class="space-x-4 fade-in">
+                        <button class="bg-bd-yellow text-bd-green px-6 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition-colors">
+                            ভর্তি তথ্য
+                        </button>
+                        <button class="border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-bd-green transition-colors">
+                            আরো জানুন
+                        </button>
+                    </div>
+                </div>
+                <div class="text-center float-animation">
+                    <div class="w-64 h-64 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto">
+                        <i class="fas fa-school text-8xl text-bd-yellow"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="bg-white py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-bd-green">দ্রুত সেবা</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="text-center p-6 bg-gray-50 rounded-lg hover:bg-bd-green hover:text-white transition-colors fade-in">
+                    <i class="fas fa-book-open text-4xl mb-4 text-bd-red"></i>
+                    <h3 class="text-xl font-semibold mb-2">পাঠ্যক্রম</h3>
+                    <p class="text-sm">সকল শ্রেণির পাঠ্যক্রম ও সিলেবাস</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-lg hover:bg-bd-green hover:text-white transition-colors fade-in">
+                    <i class="fas fa-users text-4xl mb-4 text-bd-red"></i>
+                    <h3 class="text-xl font-semibold mb-2">শিক্ষক তালিকা</h3>
+                    <p class="text-sm">সকল শিক্ষকের তথ্য ও যোগাযোগ</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-lg hover:bg-bd-green hover:text-white transition-colors fade-in">
+                    <i class="fas fa-calendar-alt text-4xl mb-4 text-bd-red"></i>
+                    <h3 class="text-xl font-semibold mb-2">নোটিশ বোর্ড</h3>
+                    <p class="text-sm">সকল বিজ্ঞপ্তি ও তারিখ</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-lg hover:bg-bd-green hover:text-white transition-colors fade-in">
+                    <i class="fas fa-phone text-4xl mb-4 text-bd-red"></i>
+                    <h3 class="text-xl font-semibold mb-2">যোগাযোগ</h3>
+                    <p class="text-sm">প্রতিষ্ঠানের সাথে যোগাযোগ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-gray-100 py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <h2 class="text-3xl font-bold mb-6 text-bd-green">আমাদের সম্পর্কে</h2>
+                    <p class="text-lg mb-6 text-gray-700">
+                        ১৯৫২ সালে প্রতিষ্ঠিত আমাদের বিদ্যালয়টি গত ৭০ বছরে হাজার হাজার শিক্ষার্থীকে উচ্চ শিক্ষায় পাঠিয়েছে। আমাদের লক্ষ্য একটি আদর্শ শিক্ষা প্রতিষ্ঠান হিসেবে শিক্ষার্থীদের সুশিক্ষা প্রদান করা।
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check-circle text-bd-green text-xl"></i>
+                            <span class="text-gray-700">মানসম্পন্ন শিক্ষা প্রদান</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check-circle text-bd-green text-xl"></i>
+                            <span class="text-gray-700">নৈতিক মূল্যবোধ শিক্ষা</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check-circle text-bd-green text-xl"></i>
+                            <span class="text-gray-700">আধুনিক শিক্ষা পদ্ধতি</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center fade-in">
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <h3 class="text-2xl font-bold mb-4 text-bd-green">আমাদের লক্ষ্য</h3>
+                        <p class="text-gray-700 mb-4">
+                            "শিক্ষার আলোয় আলোকিত করে গড়ে তুলবো সুন্দর সমাজ"
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 text-center">
+                            <div>
+                                <div class="text-2xl font-bold text-bd-red">৫০০+</div>
+                                <div class="text-sm text-gray-600">শিক্ষার্থী</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold text-bd-red">৩০+</div>
+                                <div class="text-sm text-gray-600">শিক্ষক</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold text-bd-red">৭০+</div>
+                                <div class="text-sm text-gray-600">বছরের ঐতিহ্য</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold text-bd-red">৯৮%</div>
+                                <div class="text-sm text-gray-600">পাসের হার</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Section -->
+    <section id="academics" class="bg-white py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-bd-green">শিক্ষা কার্যক্রম</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg fade-in">
+                    <h3 class="text-xl font-bold mb-4 text-bd-green">পাঠ্যক্রম</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><i class="fas fa-check text-bd-green mr-2"></i>৬ষ্ঠ থেকে ১০ম শ্রেণি</li>
+                        <li class="flex items-center"><i class="fas fa-check text-bd-green mr-2"></i>বিজ্ঞান বিভাগ</li>
+                        <li class="flex items-center"><i class="fas fa-check text-bd-green mr-2"></i>মানবিক বিভাগ</li>
+                        <li class="flex items-center"><i class="fas fa-check text-bd-green mr-2"></i>ব্যবসায় শিক্ষা</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg fade-in">
+                    <h3 class="text-xl font-bold mb-4 text-bd-green">শ্রেণি ভিত্তিক শিক্ষার্থী</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>৬ষ্ঠ শ্রেণি</span>
+                            <span class="font-semibold">৮৫ জন</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>৭ম শ্রেণি</span>
+                            <span class="font-semibold">৯২ জন</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>৮ম শ্রেণি</span>
+                            <span class="font-semibold">৮৮ জন</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>৯ম শ্রেণি</span>
+                            <span class="font-semibold">৯৫ জন</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>১০ম শ্রেণি</span>
+                            <span class="font-semibold">৯০ জন</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg fade-in">
+                    <h3 class="text-xl font-bold mb-4 text-bd-green">আসন সংখ্যা</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>৬ষ্ঠ শ্রেণি</span>
+                            <span class="font-semibold text-bd-red">১০০ আসন</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>৭ম শ্রেণি</span>
+                            <span class="font-semibold text-bd-red">৫ আসন</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>৮ম শ্রেণি</span>
+                            <span class="font-semibold text-bd-red">৮ আসন</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>৯ম শ্রেণি</span>
+                            <span class="font-semibold text-bd-red">৩ আসন</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>১০ম শ্রেণি</span>
+                            <span class="font-semibold text-bd-red">বন্ধ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section id="teachers" class="bg-gray-100 py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-bd-green">শিক্ষক-শিক্ষিকা</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center fade-in">
+                    <div class="w-24 h-24 bg-bd-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user-tie text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">মো. আব্দুল করিম</h3>
+                    <p class="text-bd-green font-semibold mb-2">প্রধান শিক্ষক</p>
+                    <p class="text-gray-600 mb-4">এম.এ (বাংলা), বি.এড</p>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center justify-center">
+                            <i class="fas fa-phone text-bd-green mr-2"></i>
+                            <span>০১৭১২৩৪৫৬৭৮</span>
+                        </div>
+                        <div class="flex items-center justify-center">
+                            <i class="fas fa-envelope text-bd-green mr-2"></i>
+                            <span>karim@school.edu.bd</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center fade-in">
+                    <div class="w-24 h-24 bg-bd-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">মিসেস রাহেলা খাতুন</h3>
+                    <p class="text-bd-green font-semibold mb-2">বাংলা শিক্ষক</p>
+                    <p class="text-gray-600 mb-4">এম.এ (বাংলা), বি.এড</p>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center justify-center">
+                            <i class="fas fa-phone text-bd-green mr-2"></i>
+                            <span>০১৮১২৩৪৫৬৭৮</span>
+                        </div>
+                        <div class="flex items-center justify-center">
+                            <i class="fas fa-envelope text-bd-green mr-2"></i>
+                            <span>rahela@school.edu.bd</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center fade-in">
+                    <div class="w-24 h-24 bg-bd-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">মো. তারেক আহমেদ</h3>
+                    <p class="text-bd-green font-semibold mb-2">গণিত শিক্ষক</p>
+                    <p class="text-gray-600 mb-4">এম.এস.সি (গণিত), বি.এড</p>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center justify-center">
+                            <i class="fas fa-phone text-bd-green mr-2"></i>
+                            <span>০১৯১২৩৪৫৬৭৮</span>
+                        </div>
+                        <div class="flex items-center justify-center">
+                            <i class="fas fa-envelope text-bd-green mr-2"></i>
+                            <span>tarek@school.edu.bd</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-8">
+                <button class="bg-bd-green text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors">
+                    সকল শিক্ষক দেখুন
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notice Board -->
+    <section class="bg-white py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-bd-green">নোটিশ বোর্ড</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg fade-in">
+                    <h3 class="text-xl font-bold mb-4 text-bd-green">সাম্প্রতিক ঘোষণা</h3>
+                    <div class="space-y-4">
+                        <div class="border-l-4 border-bd-red pl-4">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-semibold">বার্ষিক ক্রীড়া প্রতিযোগিতা</h4>
+                                    <p class="text-sm text-gray-600">২৫ জানুয়ারি ২০২৫</p>
+                                </div>
+                                <span class="text-xs bg-bd-red text-white px-2 py-1 rounded">নতুন</span>
+                            </div>
+                        </div>
+                        <div class="border-l-4 border-bd-green pl-4">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-semibold">অর্ধ বার্ষিক পরীক্ষার রুটিন</h4>
+                                    <p class="text-sm text-gray-600">২০ জানুয়ারি ২০২৫</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="border-l-4 border-bd-green pl-4">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-semibold">নতুন ভর্তি বিজ্ঞপ্তি</h4>
+                                    <p class="text-sm text-gray-600">১৫ জানুয়ারি ২০২৫</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg fade-in">
+                    <h3 class="text-xl font-bold mb-4 text-bd-green">আসন্ন কার্যক্রম</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-bd-red rounded-full flex items-center justify-center">
+                                <span class="text-white font-bold">৩০</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">বিজয় দিবস উদযাপন</h4>
+                                <p class="text-sm text-gray-600">জানুয়ারি ২০২৫</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-bd-green rounded-full flex items-center justify-center">
+                                <span class="text-white font-bold">০৫</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">বিজ্ঞান মেলা</h4>
+                                <p class="text-sm text-gray-600">ফেব্রুয়ারি ২০২৫</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-bd-yellow rounded-full flex items-center justify-center">
+                                <span class="text-bd-green font-bold">২১</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">শহীদ দিবস</h4>
+                                <p class="text-sm text-gray-600">ফেব্রুয়ারি ২০২৫</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-bd-green text-white py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">যোগাযোগ করুন</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="fade-in">
+                    <h3 class="text-2xl font-bold mb-6">যোগাযোগের তথ্য</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-map-marker-alt text-bd-yellow text-xl"></i>
+                            <div>
+                                <h4 class="font-semibold">ঠিকানা</h4>
+                                <p>১২৩, স্কুল রোড, ঢাকা-১০০০</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-phone text-bd-yellow text-xl"></i>
+                            <div>
+                                <h4 class="font-semibold">ফোন</h4>
+                                <p>০২-৮৮৮৮৮৮৮৮</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-mobile-alt text-bd-yellow text-xl"></i>
+                            <div>
+                                <h4 class="font-semibold">মোবাইল</h4>
+                                <p>০১৭১২৩৪৫৬৭৮</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-envelope text-bd-yellow text-xl"></i>
+                            <div>
+                                <h4 class="font-semibold">ইমেইল</h4>
+                                <p>info@bangladeshschool.edu.bd</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <h3 class="text-2xl font-bold mb-6">বার্তা পাঠান</h3>
+                    <form id="contact-form" class="space-y-4">
+                        <div>
+                            <input type="text" id="name" placeholder="আপনার নাম" class="w-full p-3 rounded-lg text-gray-800" required>
+                        </div>
+                        <div>
+                            <input type="email" id="email" placeholder="ইমেইল ঠিকানা" class="w-full p-3 rounded-lg text-gray-800" required>
+                        </div>
+                        <div>
+                            <input type="tel" id="phone" placeholder="মোবাইল নাম্বার" class="w-full p-3 rounded-lg text-gray-800">
+                        </div>
+                        <div>
+                            <textarea id="message" placeholder="আপনার বার্তা" rows="5" class="w-full p-3 rounded-lg text-gray-800" required></textarea>
+                        </div>
+                        <button type="submit" class="bg-bd-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-red-600 transition-colors">
+                            বার্তা পাঠান
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">বাংলাদেশ উচ্চ বিদ্যালয়</h3>
+                    <p class="text-gray-400">শিক্ষা, সংস্কৃতি ও নৈতিক মূল্যবোধের আলোকে গড়ে তোলা একটি আদর্শ শিক্ষা প্রতিষ্ঠান।</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">দ্রুত লিংক</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#about" class="hover:text-white">আমাদের সম্পর্কে</a></li>
+                        <li><a href="#academics" class="hover:text-white">শিক্ষা কার্যক্রম</a></li>
+                        <li><a href="#teachers" class="hover:text-white">শিক্ষক-শিক্ষিকা</a></li>
+                        <li><a href="#contact" class="hover:text-white">যোগাযোগ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">তথ্য সেবা</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>ঠিকানা: ১২৩, স্কুল রোড, ঢাকা</li>
+                        <li>মোবাইল: ০১৭১২৩৪৫৬৭৮</li>
+                        <li>ইমেইল: info@school.edu.bd</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">অনুসরণ করুন</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white text-2xl">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white text-2xl">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white text-2xl">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white text-2xl">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; ২০২৫ বাংলাদেশ উচ্চ বিদ্যালয়. সর্বস্বত্ব সংরক্ষিত।</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
